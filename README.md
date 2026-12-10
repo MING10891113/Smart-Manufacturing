@@ -1,7 +1,7 @@
 # AI-Driven Vehicle Path Planning Using Deep Reinforcement Learning in Smart Manufacturing
 
 **A simulation-based comparison of A\*, Dijkstra, DQN and PPO for Automated Guided Vehicle (AGV) navigation**
-Smart Manufacturing (IN317) — John 1133506, Alice 1133516, Aziz 1133566, Aki 1133571
+Smart Manufacturing (IN317) — John 1133506, Aki 1133571, Alice 1133516, Aziz 1133566
 
 This folder is the working implementation of the project proposal: a 10 × 10 smart-factory
 grid, two classical planners (A\*, Dijkstra), two deep reinforcement learning agents
