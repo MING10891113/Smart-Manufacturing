@@ -1,5 +1,37 @@
 [
   {
+    "id": "48752645775",
+    "branch": "main",
+    "actor": "ccalice07",
+    "sender": "ccalice07",
+    "before": "4c612723d13c37e0336e88e2105053c346e73dc6",
+    "after": "705aced079662f7b1f8c822b425974123b978374",
+    "created": false,
+    "forced": false,
+    "scope": "完整 before..after 提交範圍；逐提交取得修改檔案",
+    "workflow_created_at_taipei": "2026-12-11 17:17:14 +08:00",
+    "recorded_at_taipei": "2026-12-11 17:17:21 +08:00",
+    "run_url": "https://github.com/MING10891113/Smart-Manufacturing/actions/runs/48752645775",
+    "commits": [
+      {
+        "sha": "d254043e8e9204bf03b8ea257cd5df99d15f9648",
+        "message": "ci: add automatic team upload records",
+        "author_login": "claude"
+      },
+      {
+        "sha": "0b0e54b0dd017b117f7957f0366f03427141fff8",
+        "message": "docs: record team upload 48484208453",
+        "author_login": "github-actions[bot]"
+      },
+      {
+        "sha": "705aced079662f7b1f8c822b425974123b978374",
+        "message": "Merge pull request #2: add automatic team upload records",
+        "author_login": "ccalice07"
+      }
+    ],
+    "detail": "pushes/48752645775.md"
+  },
+  {
     "id": "48484208453",
     "branch": "ci/team-upload-records",
     "actor": "ccalice07",
