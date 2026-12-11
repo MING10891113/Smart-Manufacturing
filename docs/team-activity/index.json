@@ -52,5 +52,28 @@
       }
     ],
     "detail": "pushes/48484208453.md"
+  },
+  {
+    "id": "backfill-4c61272",
+    "branch": "main",
+    "actor": "MING10891113",
+    "sender": "MING10891113",
+    "before": "0000000000000000000000000000000000000000",
+    "after": "4c612723d13c37e0336e88e2105053c346e73dc6",
+    "created": true,
+    "forced": false,
+    "scope": "補登：工作流程啟用前的上傳。帳號與時間取自 GitHub 儲存庫活動紀錄（repos activity API），不是工作流程建立時間。",
+    "workflow_created_at_taipei": "2026-12-10 00:25:31 +08:00（補登）",
+    "recorded_at_taipei": "補登於 2026-12-12",
+    "run_url": "",
+    "backfilled": true,
+    "commits": [
+      {
+        "sha": "4c612723d13c37e0336e88e2105053c346e73dc6",
+        "message": "Add AGV path-planning simulation comparing A*, Dijkstra, DQN and PPO",
+        "author_login": "MING10891113"
+      }
+    ],
+    "detail": "pushes/backfill-4c61272.md"
   }
 ]
