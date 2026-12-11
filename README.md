@@ -187,3 +187,15 @@ machine-dependent).
 - **獎勵調整：** 只用原本的 +100／−1／−10，DQN 無法收斂（成功率 0–6%）。依照提案的風險管理（調整 reward function），加入「以位能為基礎的獎勵塑形」（依與終點的曼哈頓距離），理論上不會改變最佳策略，只是加快學習。
 
 **結論：** 在已知、靜態的工廠地圖中，訓練好的 DQN 和 PPO 可以達到與 A\*、Dijkstra 相同的表現；但它們不會自動超越傳統演算法，計算量較大，且當工廠佈局改變並擋住原本路線時，泛化能力明顯不足。傳統演算法中，A\* 能用遠少於 Dijkstra 的搜尋量找到同樣的最短路徑。
+
+<!-- team-activity:start -->
+## 自動組員更新紀錄
+
+最近上傳者：ccalice07；時間：2026-12-10 14:02:57 +08:00。
+
+[每次上傳的帳號、時間、提交與檔案差異](docs/team-activity/README.md)
+
+| 時間（Asia/Taipei） | 上傳帳號 | 變更摘要 |
+|---|---|---|
+| 2026-12-10 14:02:57 +08:00 | ccalice07 | [ci: add automatic team upload records](docs/team-activity/pushes/48484208453.md) |
+<!-- team-activity:end -->
