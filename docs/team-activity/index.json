@@ -1,5 +1,27 @@
 [
   {
+    "id": "48839560174",
+    "branch": "docs/backfill-initial-upload",
+    "actor": "ccalice07",
+    "sender": "ccalice07",
+    "before": "0000000000000000000000000000000000000000",
+    "after": "f009225044b30034afb0e2c2ef362a1d8d6b9456",
+    "created": true,
+    "forced": false,
+    "scope": "建立新分支：收錄 push payload 提供的提交（無 before 可比較）；不補登既有歷史。",
+    "workflow_created_at_taipei": "2026-12-12 01:44:14 +08:00",
+    "recorded_at_taipei": "2026-12-12 01:44:20 +08:00",
+    "run_url": "https://github.com/MING10891113/Smart-Manufacturing/actions/runs/48839560174",
+    "commits": [
+      {
+        "sha": "f009225044b30034afb0e2c2ef362a1d8d6b9456",
+        "message": "docs: backfill the initial upload into team upload records",
+        "author_login": "claude"
+      }
+    ],
+    "detail": "pushes/48839560174.md"
+  },
+  {
     "id": "48752645775",
     "branch": "main",
     "actor": "ccalice07",

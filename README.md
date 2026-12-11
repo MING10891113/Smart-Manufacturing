@@ -191,12 +191,13 @@ machine-dependent).
 <!-- team-activity:start -->
 ## 自動組員更新紀錄
 
-最近上傳者：ccalice07；時間：2026-12-11 17:17:14 +08:00。
+最近上傳者：ccalice07；時間：2026-12-12 01:44:14 +08:00。
 
 [每次上傳的帳號、時間、提交與檔案差異](docs/team-activity/README.md)
 
 | 時間（Asia/Taipei） | 上傳帳號 | 變更摘要 |
 |---|---|---|
+| 2026-12-12 01:44:14 +08:00 | ccalice07 | [docs: backfill the initial upload into team upload records](docs/team-activity/pushes/48839560174.md) |
 | 2026-12-11 17:17:14 +08:00 | ccalice07 | [ci: add automatic team upload records；docs: record team upload 48484208453；Merge pull request #2: add automatic team upload records](docs/team-activity/pushes/48752645775.md) |
 | 2026-12-10 14:02:57 +08:00 | ccalice07 | [ci: add automatic team upload records](docs/team-activity/pushes/48484208453.md) |
 | 2026-12-10 00:25:31 +08:00（補登） | MING10891113 | [Add AGV path-planning simulation comparing A*, Dijkstra, DQN and PPO](docs/team-activity/pushes/backfill-4c61272.md) |
