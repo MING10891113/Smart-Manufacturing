@@ -8,3 +8,4 @@
 |---|---|---|---|---|
 | 2026-12-11 17:17:14 +08:00 | ccalice07 | main | ci: add automatic team upload records；docs: record team upload 48484208453；Merge pull request #2: add automatic team upload records | [查看](pushes/48752645775.md) |
 | 2026-12-10 14:02:57 +08:00 | ccalice07 | ci/team-upload-records | ci: add automatic team upload records | [查看](pushes/48484208453.md) |
+| 2026-12-10 00:25:31 +08:00（補登） | MING10891113 | main | Add AGV path-planning simulation comparing A*, Dijkstra, DQN and PPO | [查看](pushes/backfill-4c61272.md) |
